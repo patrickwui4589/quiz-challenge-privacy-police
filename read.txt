@@ -1,0 +1,163 @@
+
+# Politique de confidentialité – Quiz Challenge
+
+**Dernière mise à jour : 23 décembre 2026**
+
+**Développeur :** PatrickDev  
+**Contact :** patrickwuidji.dev@gmail.com
+
+## 1. Présentation
+
+Quiz Challenge est une application mobile de quiz de culture générale, proposée sur Android et iOS par PatrickDev.
+
+La présente politique explique comment les informations des utilisateurs sont traitées dans le cadre du fonctionnement du jeu, de la récupération des questions, de la sauvegarde de la progression et de la diffusion éventuelle de publicités.
+
+## 2. Données de jeu enregistrées
+
+Quiz Challenge enregistre localement, sur l'appareil de l'utilisateur, certaines données nécessaires au fonctionnement du jeu, notamment :
+
+- Les scores et résultats des parties ;
+- Le nombre de parties jouées ;
+- Le nombre de bonnes réponses ;
+- Les statistiques et la progression ;
+- Les pièces virtuelles et récompenses ;
+- Les informations relatives aux récompenses quotidiennes ;
+- Les questions téléchargées pour une utilisation hors ligne.
+
+Ces informations sont enregistrées au moyen des mécanismes de stockage local de l'application.
+
+Le fonctionnement actuellement identifié ne nécessite pas la création d'un compte utilisateur.
+
+## 3. Questions en ligne et connexion Internet
+
+Quiz Challenge utilise le service externe QuizAPI, accessible à l'adresse :
+
+https://quizzapi.jomoreschi.fr/
+
+Ce service permet de récupérer des questions de culture générale et de les enregistrer localement afin de proposer certaines fonctionnalités hors ligne.
+
+Lors de la connexion à ce service, des données techniques, comme l'adresse IP et des informations relatives à la requête, peuvent être accessibles au fournisseur du service.
+
+PatrickDev ne transmet pas volontairement les scores, les résultats des parties ou les statistiques personnelles du joueur à QuizAPI dans le fonctionnement actuellement identifié.
+
+## 4. Publicités
+
+Quiz Challenge peut afficher des publicités afin de financer le développement et la maintenance du jeu.
+
+La version du code examinée utilise Google AdMob, fourni par Google.
+
+Le service publicitaire peut traiter des informations telles que :
+
+- L'adresse IP ;
+- Les caractéristiques techniques de l'appareil ;
+- Les identifiants publicitaires lorsque leur utilisation est autorisée ;
+- La localisation approximative ;
+- Les interactions avec les publicités ;
+- Les informations de diagnostic et de performance.
+
+Ces informations peuvent servir à diffuser des publicités, mesurer leurs performances, prévenir la fraude et personnaliser les annonces lorsque cela est autorisé.
+
+Politique de confidentialité de Google :
+
+https://policies.google.com/privacy
+
+Si une version ultérieure du jeu utilise Yodo1 MAS, les traitements publicitaires de ce service et de ses partenaires seront également applicables.
+
+Politique de confidentialité de Yodo1 :
+
+https://policy.yodo1.com/website/en/privacy.html
+
+## 5. Consentement publicitaire
+
+Lorsque la législation exige le consentement de l'utilisateur pour certains traitements publicitaires, ce consentement doit être recueilli avant leur mise en œuvre.
+
+Sur iOS, le suivi publicitaire soumis au système App Tracking Transparency nécessite l'autorisation correspondante de l'utilisateur.
+
+Les utilisateurs peuvent également gérer certaines préférences publicitaires dans les paramètres de confidentialité de leur appareil.
+
+Le refus de la personnalisation n'empêche pas nécessairement l'affichage de publicités non personnalisées.
+
+## 6. Utilisation des données
+
+Les informations traitées servent notamment à :
+
+- Assurer le fonctionnement du jeu ;
+- Enregistrer les scores et les statistiques ;
+- Gérer la progression et les récompenses ;
+- Fournir les questions en ligne ;
+- Permettre l'utilisation hors ligne des questions enregistrées ;
+- Afficher et mesurer les publicités lorsque celles-ci sont activées ;
+- Protéger la sécurité et la stabilité de l'application.
+
+## 7. Stockage et conservation
+
+Les statistiques, résultats et questions téléchargées sont enregistrés localement sur l'appareil.
+
+L'utilisateur peut réinitialiser ses statistiques lorsque cette fonctionnalité est disponible ou effacer les données de l'application depuis les paramètres de son appareil.
+
+La désinstallation peut également supprimer les données locales, sous réserve d'éventuelles sauvegardes du système d'exploitation.
+
+Les données techniques traitées par les fournisseurs tiers sont soumises à leurs propres règles de conservation.
+
+## 8. Partage des données
+
+PatrickDev ne vend pas directement les scores et statistiques enregistrés localement.
+
+Des données techniques peuvent toutefois être traitées par les fournisseurs nécessaires au fonctionnement des questions en ligne ou des publicités.
+
+Ces fournisseurs peuvent appliquer leurs propres politiques de confidentialité.
+
+## 9. Protection des enfants
+
+Quiz Challenge s'engage à respecter les règles applicables en matière de protection des données des mineurs.
+
+Les traitements publicitaires concernant les enfants doivent respecter les restrictions légales et les exigences des plateformes Android et iOS.
+
+Un parent ou représentant légal peut contacter PatrickDev pour toute demande concernant les données personnelles de son enfant.
+
+## 10. Sécurité
+
+PatrickDev cherche à assurer un niveau de sécurité approprié pour les données traitées par l'application.
+
+Cependant, aucun moyen de stockage ou de transmission électronique ne garantit une sécurité absolue.
+
+## 11. Droits des utilisateurs
+
+Selon leur pays de résidence et les lois applicables, les utilisateurs peuvent disposer notamment des droits suivants :
+
+- Accès à leurs données personnelles ;
+- Rectification des données inexactes ;
+- Suppression des données ;
+- Opposition ou limitation de certains traitements ;
+- Portabilité, lorsque celle-ci est applicable ;
+- Retrait de leur consentement.
+
+Les demandes peuvent être adressées à :
+
+patrickwuidji.dev@gmail.com
+
+Les utilisateurs situés en France peuvent également saisir la CNIL :
+
+https://www.cnil.fr/
+
+## 12. Transferts internationaux
+
+Certains fournisseurs externes peuvent traiter des données en dehors du pays de résidence de l'utilisateur.
+
+Ces traitements doivent respecter les exigences légales applicables, notamment les règles du RGPD concernant les transferts internationaux de données.
+
+## 13. Modification de la politique
+
+Cette politique peut être mise à jour afin de refléter les modifications de Quiz Challenge, l'intégration de nouveaux services ou l'évolution de la réglementation.
+
+La date de dernière mise à jour sera modifiée en conséquence.
+
+## 14. Contact
+
+Pour toute question relative à la confidentialité, aux données personnelles ou à l'application :
+
+**PatrickDev**  
+**Application :** Quiz Challenge  
+**E-mail :** patrickwuidji.dev@gmail.com
+
+© 2026 PatrickDev. Tous droits réservés.
